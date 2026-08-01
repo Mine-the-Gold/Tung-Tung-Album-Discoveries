@@ -1,0 +1,82 @@
+@font-face {
+    font-family: "Nosifer";
+    src: url("fonts/Nosifer-Regular.ttf");
+}
+
+header{
+    display: flow-root;
+    background-color: chocolate;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header>h1
+{
+    margin-top: 45px;
+    font-family: monospace;
+}
+
+#tungImage1{
+    margin-top: 35px;
+    float: left;
+}
+
+#tungImage2{
+    margin-top: 35px;
+    float: right;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+#songRegion{
+    background-color: #ffae2d;
+
+    text-align: center;
+    font-size: 25px;
+}
+
+#songRegion>pre{
+    text-shadow: 5px 3px 5px color-mix(in hsl, #ffae2d, #000000);
+}
+
+#TungSongImage{
+
+    border: groove 10px rgb(122, 102, 11);
+    border-radius: 10px;
+}
+
+#songLinkRegion{
+    background-color: bisque;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#tungTungSong{ 
+    align-self: center;
+    width: 1200px;
+}
+
+
+#videoRegion{
+    background-color: cornflowerblue;
+    text-align: center;
+}
+
+#tungVideo{
+    border: 10px black dotted;
+}
+
+#virusButton{
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400px;
+    font-style: normal;
+    font-size: 100px;
+
+    margin: 0px;
+
+    background-color: red;
+}
