@@ -3,6 +3,10 @@
     src: url("fonts/Nosifer-Regular.ttf");
 }
 
+body{
+    margin-right: 10px;
+}
+
 header{
     display: flow-root;
     background-color: chocolate;
