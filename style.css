@@ -1,13 +1,13 @@
 @font-face {
     font-family: "Nosifer";
-    src: url("Nosifer-Regular.ttf");
+    src: url("fonts/Nosifer-Regular.ttf");
 }
 
 body{
     margin-right: auto;
 }
 
-header{
+.tungHeader{
     display: flow-root;
     background-color: chocolate;
     text-align: center;
@@ -16,7 +16,7 @@ header{
 }
 
 
-header>h1
+.tungHeader>h1
 {
     margin-top: 1.2em;
     font-family: monospace;
@@ -32,16 +32,84 @@ header>h1
     float: right;
 }
 
-.navbar{
-    background-color: rgb(203, 201, 201);
+.homeParagraph{
+    background-color: rgb(219, 219, 219);
+    border: 0.1em solid rgb(160, 158, 158);
+    font-size: 2em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.aboutParagraph{
+    background-color: rgb(219, 219, 219);
+    border: 0.1em solid rgb(160, 158, 158);
+    font-size: 1.5em;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.homeParagraph>pre>img{
+    width: 10em;
+    float: right;
+}
+
+.biographyParagraph{
+    background-color: rgb(219, 219, 219);
+    border: 0.1em solid rgb(160, 158, 158);
+    font-size: 1.5em;
+    font-family: 'Courier New', Courier, monospace;
+    display: flow-root;
+}
+
+.biographyParagraph>pre{
+    white-space: normal;
+}
+
+.imageRight{
+    position: relative;
+    margin: 0.5em;
+    top: -7.5em;
+    float: right;
+    text-align: center;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50em;
+    text-wrap-mode: wrap;
+}
+
+.imageRight img{
+    width: 15em;
+    border: 0.1em black solid;
+}
+
+.imageLeft{
+    position: relative;
+    margin: 0.5em;
+    top: -7.5em;
+    float: left;
+    text-align: center;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50em;
+    text-wrap-mode: wrap;
+}
+
+.imageLeft img{
+    width: 15em;
+    border: 0.1em black solid;
 }
 
 
+.navbar{
+    background-color: rgb(203, 201, 201);
+}
 
 .options li{
     display: inline-block;
     background-color: rgb(166, 166, 166);
     border-right: #000000 solid 0.2em;
+}
+
+.options li:hover{
+    background-color: rgb(111, 109, 109);
 }
 
 .navbar>.options>:first-child{
