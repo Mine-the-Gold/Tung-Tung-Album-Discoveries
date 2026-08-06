@@ -11,7 +11,7 @@ body{
     display: flow-root;
     background-color: chocolate;
     text-align: center;
-    font-size: 1.5em;
+     font-size: clamp(16px, 2vw, 24px);
     font-family: 'Courier New', Courier, monospace;
 }
 
@@ -24,11 +24,15 @@ body{
 
 #tungImage1{
     margin-top: 1.2em;
+    max-width: 100%;
+    height: calc( auto - 0.75vh);
     float: left;
 }
 
 #tungImage2{
     margin-top: 1.2em;
+    max-width: 100%;
+    height: calc( auto - 0.75vh);
     float: right;
 }
 
@@ -118,11 +122,9 @@ body{
 
 .options li a{
     text-decoration: none;
-    font-size: 2em;
+    font-size: 3vh;
     color: black;
-
-    margin: 1em;
-
+    margin: 1vw;
 }
 
 body{
@@ -176,4 +178,123 @@ body{
     margin: 0;
 
     background-color: red;
+}
+
+
+/* ---------------- Mobile ---------------- */
+
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .tungHeader {
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .tungHeader h1 {
+        font-size: 2rem;
+        margin: 10px 0;
+    }
+
+    #tungImage1{
+        display: none;
+    }
+    #tungImage2 {
+        float: none;
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+        height: auto;
+    }
+
+    .navbar {
+        padding: 0;
+    }
+
+    .options {
+        padding: 0;
+        margin: 0;
+    }
+
+    .options li {
+        display: block;
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid black;
+        text-align: center;
+    }
+
+    .options li a {
+        display: block;
+        padding: 15px;
+        font-size: 1.2rem;
+        margin: 0;
+    }
+
+    .homeParagraph,
+    .aboutParagraph,
+    .biographyParagraph {
+        font-size: 1rem;
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .homeParagraph pre,
+    .biographyParagraph pre {
+        white-space: pre-wrap;
+    }
+
+    .homeParagraph img {
+        float: none;
+        display: block;
+        width: 80%;
+        margin: 15px auto;
+    }
+
+    .imageLeft,
+    .imageRight {
+        float: none;
+        position: static;
+        max-width: 100%;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .imageLeft img,
+    .imageRight img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    #songRegion {
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+
+    #songLinkRegion {
+        font-size: 1.5rem;
+        padding: 15px;
+    }
+
+    #tungTungSong {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #tungVideo {
+        width: 100%;
+        height: auto;
+        border-width: 5px;
+    }
+
+    #virusButton {
+        font-size: 2rem;
+        width: 100%;
+        padding: 15px;
+    }
 }
